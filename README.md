@@ -1,6 +1,10 @@
-![Status - Incubating](https://img.shields.io/static/v1?label=Status&message=Incubating&color=FEFF3A&style=for-the-badge)
+![Status - Archived](https://img.shields.io/static/v1?label=Status&message=Archived&color=9F9F9F&style=for-the-badge)
 
 # EU Data Act Project
+
+This project is now complete. Read our recommendations in [Improve
+Your EU Data Act Implementation with COVESA
+Specifications](arguments/Improve%20Your%20EU%20Data%20Act%20Implementation%20with%20COVESA%20Specifications.md).
 
 We propose to cooperate within COVESA on proposing open standards for
 interoperability of data processing services.
