@@ -1,4 +1,4 @@
-![Status - Archived](https://img.shields.io/static/v1?label=Status&message=Incubating&color=FEFF3A&style=for-the-badge)
+![Status - Archived](https://img.shields.io/static/v1?label=Status&message=Archived&color=9F9F9F&style=for-the-badge)
 
 # EU Data Act Project
 
